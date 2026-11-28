@@ -13,7 +13,11 @@ val appVersionCode = appVersionName.substringBefore('-').split('.').map { it.toI
 android {
     ndkVersion = "28.0.13004108"
     namespace = "online.codyuhi.gamedeals"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 2
+        }
+    }
 
     defaultConfig {
         applicationId = "online.codyuhi.gamedeals"
