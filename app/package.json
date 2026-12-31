@@ -12,7 +12,7 @@
   },
   "dependencies": {
     "@fortawesome/fontawesome-free": "^7.3.1",
-    "glob": "^14.0.8",
+    "glob": "^15.0.14",
     "minimatch": "^11.0.25",
     "vue": "^3.5.48",
     "vue-router": "^5.7.7"
